@@ -10,7 +10,7 @@ This project showcases my second low-fidelity UX/UI design project, focusing on 
 
 ## Design Preview
 
-The design preview will be added soon.
+![Low-Fidelity Project 02](./design.png)
 
 ## Project Goals
 
