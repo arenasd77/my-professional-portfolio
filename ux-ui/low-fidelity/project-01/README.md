@@ -1,4 +1,4 @@
-# Low-Fidelity Project 01
+# Low-Fidelity Burguir App
 
 ## Overview
 
